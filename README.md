@@ -18,9 +18,9 @@
 
 ### About me
 
-- 🎓 Final year of a **double degree**: CentraleSupélec engineering school + **MIA** research master's (Mathematics & AI) at Université Paris-Saclay
-- 🌍 Building **personal projects with an environmental/social impact**
-- 🔭 **Looking for an end-of-studies internship** in an **impact-driven company**, on a **technical role** (ML / data / applied maths). Let's talk!
+-  Final year of a **double degree**: CentraleSupélec engineering school + **MIA** research master's (Mathematics & AI) at Université Paris-Saclay
+-  Building **personal projects with an environmental/social impact**
+-  **Looking for an end-of-studies internship** in an **impact-driven company**, on a **technical role** (ML / data / applied maths). Let's talk!
 
 ### Experience
 
