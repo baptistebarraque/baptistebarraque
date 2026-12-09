@@ -1,4 +1,4 @@
-<h1 align="center">Yo, I'm Baptiste 👽</h1>
+<h1 align="center">Baptiste</h1>
 
 <p align="center">
   <b>Final-year student · Machine Learning & Applied Mathematics</b><br>
